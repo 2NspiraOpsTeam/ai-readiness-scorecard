@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useMemo, useState } from 'react';
+import ReadinessDimensions from './readiness-dimensions';
 import {
   PolarAngleAxis,
   PolarGrid,
@@ -392,6 +393,8 @@ export default function AssessmentExperience() {
               </div>
             </div>
           </div>
+
+          <ReadinessDimensions />
 
           <div id="product-overview" className="three-col">
             <StatCard label="Audience" value={industryProfile.shortLabel} helper={industryProfile.audience} />
